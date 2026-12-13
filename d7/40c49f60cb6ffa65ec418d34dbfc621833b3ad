@@ -1,0 +1,42 @@
+charts/artifact-keeper/README.md
+  s_7295de5a5caaa6::t_d06218284f9da0 726
+charts/artifact-keeper/templates/scan-worker-deployment.yaml
+  s_7295de5a5caaa6::t_7549c3b14fc902 91
+charts/artifact-keeper/templates/scan-worker-service.yaml
+  s_7295de5a5caaa6::t_9a5b937d011fa1 5-10
+charts/artifact-keeper/templates/servicemonitor.yaml
+  s_7295de5a5caaa6::t_53ec5bc884b3e8 39-40
+charts/artifact-keeper/README.md.gotmpl
+  s_7295de5a5caaa6::t_2bd266b7ac54a1 477
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "d740c49f60cb6ffa65ec418d34dbfc621833b3ad",
+  "prompts": {},
+  "sessions": {
+    "s_7295de5a5caaa6": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "c56cd63b-ec7b-4cb0-bc81-e8eb3a40f352",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "Nicola Preda <101360330+nicola-preda@users.noreply.github.com>"
+    }
+  },
+  "commit_stats": {
+    "human_additions": 0,
+    "unknown_additions": 0,
+    "ai_additions": 11,
+    "ai_accepted": 11,
+    "git_diff_deleted_lines": 9,
+    "git_diff_added_lines": 11,
+    "tool_model_breakdown": {
+      "claude::claude-opus-5-5": {
+        "ai_additions": 11,
+        "ai_accepted": 11
+      }
+    }
+  },
+  "proton_build": "1.7.6-proton.8"
+}
