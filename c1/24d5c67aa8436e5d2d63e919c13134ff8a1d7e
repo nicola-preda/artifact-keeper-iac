@@ -1,0 +1,108 @@
+.github/workflows/helm-ci.yml
+  s_91241db92deb5d::t_eed233e0207150 207-208
+charts/artifact-keeper/ci/test-values.yaml
+  s_91241db92deb5d::t_847cefc9da1b7c 47-63
+charts/artifact-keeper/templates/_helpers.tpl
+  s_91241db92deb5d::t_f697e30601ffd0 152-159,1366-1645
+  s_7295de5a5caaa6::t_4e670bc7783c27 64-101
+charts/artifact-keeper/templates/backend-deployment.yaml
+  s_91241db92deb5d::t_380a0b6e884900 197-201,203-204
+  s_7295de5a5caaa6::t_5ae192f56adc3c 73,175
+charts/artifact-keeper/templates/networkpolicy.yaml
+  s_91241db92deb5d::t_6a91c2ff838ba1 253-257,291-295,336-340,388-392,430-434
+charts/artifact-keeper/templates/servicemonitor.yaml
+  s_91241db92deb5d::t_1338c91a5bf28a 37-38,41-59
+charts/artifact-keeper/tests/test_render_scan_worker.py
+  s_91241db92deb5d::t_f66d205d8c3d50 1-104,127-133
+  s_7295de5a5caaa6::t_658a67d58e2d9e 105-126
+charts/artifact-keeper/values-scan-worker.yaml
+  s_7295de5a5caaa6::t_4cfa7ef6eb62bb 1-24
+charts/artifact-keeper/Chart.yaml
+  s_7295de5a5caaa6::t_eb1f188db5eb80 13
+charts/artifact-keeper/README.md
+  s_7295de5a5caaa6::t_5c3414e931b1fc 287,290-292,294-299,302-303,721-726,728-730
+  s_7295de5a5caaa6::t_f700f25e587562 106,731-732
+charts/artifact-keeper/README.md.gotmpl
+  s_7295de5a5caaa6::t_52ba3a5f3a24fe 471-476,478-480
+  s_7295de5a5caaa6::t_3592a9222dba01 481-482
+charts/artifact-keeper/values.yaml
+  s_7295de5a5caaa6::t_f672ce8a1b56a1 1303,1305-1307,1321,1325,1330,1344,1346,1351,1358,1360,1362,1364
+  s_7295de5a5caaa6::t_e846e1fa3ff57e 206-211
+charts/artifact-keeper/templates/scan-worker-deployment.yaml
+  s_7295de5a5caaa6::t_fddc7fdd95983f 79
+charts/artifact-keeper/tests/test_render_image_registry.py
+  s_7295de5a5caaa6::t_290fd999a31a50 173-174,232,251
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "c124d5c67aa8436e5d2d63e919c13134ff8a1d7e",
+  "prompts": {},
+  "sessions": {
+    "s_7295de5a5caaa6": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "c56cd63b-ec7b-4cb0-bc81-e8eb3a40f352",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "Nicola Preda <nicola.preda@proton.ch>"
+    },
+    "s_91241db92deb5d": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "2922876e-410c-4c46-b7ea-c707d046fd52",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "Nicola Preda <nicola.preda@proton.ch>"
+    }
+  },
+  "commit_stats": {
+    "human_additions": 0,
+    "unknown_additions": 254,
+    "ai_additions": 498,
+    "ai_accepted": 498,
+    "git_diff_deleted_lines": 259,
+    "git_diff_added_lines": 752,
+    "tool_model_breakdown": {
+      "claude::claude-opus-5-5": {
+        "ai_additions": 498,
+        "ai_accepted": 498
+      }
+    }
+  },
+  "token_usage": {
+    "attributable": {
+      "total": {
+        "input_tokens": 50,
+        "output_tokens": 12747,
+        "cache_creation_input_tokens": 674499,
+        "cache_read_input_tokens": 14581985
+      },
+      "by_tool_model": {
+        "claude::claude-opus-5-5": {
+          "input_tokens": 50,
+          "output_tokens": 12747,
+          "cache_creation_input_tokens": 674499,
+          "cache_read_input_tokens": 14581985
+        }
+      },
+      "tool_uses": {
+        "bash": 23
+      }
+    },
+    "by_prompt": {
+      "s_7295de5a5caaa6": {
+        "input_tokens": 50,
+        "output_tokens": 12747,
+        "cache_creation_input_tokens": 674499,
+        "cache_read_input_tokens": 14581985
+      }
+    },
+    "origins": [
+      "3a2c3c980cd8bb32614773e72905557f72adf6eb",
+      "c3b9be2f65cb8de23180246616c856d6349498b5",
+      "e7df92dfe63a03325ce364cc042139313635446b"
+    ]
+  },
+  "proton_build": "1.7.6-proton.8"
+}
