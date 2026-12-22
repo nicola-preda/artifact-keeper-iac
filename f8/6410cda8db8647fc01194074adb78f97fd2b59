@@ -1,0 +1,30 @@
+charts/artifact-keeper/Chart.yaml
+  s_7295de5a5caaa6::t_70cca2179234ce 14
+charts/artifact-keeper/README.md
+  s_7295de5a5caaa6::t_b340b914fda4e3 3,94,106,285,288,307,313,317,1117-1125
+charts/artifact-keeper/README.md.gotmpl
+  s_7295de5a5caaa6::t_6bb1c502015796 886-894
+charts/artifact-keeper/templates/NOTES.txt
+  s_7295de5a5caaa6::t_dd58b313ce2f5c 187
+charts/artifact-keeper/values-production.yaml
+  s_7295de5a5caaa6::t_e34a3ef40d14ba 16,57
+charts/artifact-keeper/values.yaml
+  s_7295de5a5caaa6::t_d2f9c10d8338b0 205,796-797,801,1208,1324-1325,1328
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "f86410cda8db8647fc01194074adb78f97fd2b59",
+  "prompts": {},
+  "sessions": {
+    "s_7295de5a5caaa6": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "c56cd63b-ec7b-4cb0-bc81-e8eb3a40f352",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "Nicola Preda <101360330+nicola-preda@users.noreply.github.com>"
+    }
+  },
+  "proton_build": "1.7.6-proton.8"
+}
