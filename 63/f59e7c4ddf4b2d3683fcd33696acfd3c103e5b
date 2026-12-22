@@ -1,0 +1,64 @@
+charts/artifact-keeper/README.md
+  s_7295de5a5caaa6::t_feeebe97facf73 285,290-291,296-297,299,301,727-730
+charts/artifact-keeper/README.md.gotmpl
+  s_7295de5a5caaa6::t_f753fd5a916535 476-479
+charts/artifact-keeper/ci/test-values.yaml
+  s_7295de5a5caaa6::t_8378cf36e839a0 56-57
+charts/artifact-keeper/templates/_helpers.tpl
+  s_7295de5a5caaa6::t_87387038235288 122-130,552-561,928-962,1425-1427,1429
+charts/artifact-keeper/templates/backend-deployment.yaml
+  s_7295de5a5caaa6::t_dd560e0085f2b9 68,174
+charts/artifact-keeper/templates/networkpolicy.yaml
+  s_7295de5a5caaa6::t_1fb54c9f4b0ece 253,291,336,388,399-468,500
+charts/artifact-keeper/templates/scan-worker-deployment.yaml
+  s_7295de5a5caaa6::t_6ba26ae241a689 3-19,26-28,34-38,62-68,107-111,114,135-148,155,167-168,171,177,190-195,209-215
+charts/artifact-keeper/templates/scan-worker-service.yaml
+  s_7295de5a5caaa6::t_6ed487aaacd524 14
+charts/artifact-keeper/templates/servicemonitor.yaml
+  s_7295de5a5caaa6::t_92a815c164d158 37,50-52
+charts/artifact-keeper/tests/test_render_image_registry.py
+  s_7295de5a5caaa6::t_358d7d6a9252e6 22-28,31-32,112-115,118,238,243-250
+charts/artifact-keeper/tests/test_render_scan_worker.py
+  s_7295de5a5caaa6::t_3c46420d02aa76 16,19,24-25,28-37,59,63-84,140-305
+charts/artifact-keeper/values-openshift.yaml
+  s_7295de5a5caaa6::t_b9d0640217f83b 134-138
+charts/artifact-keeper/values-scan-worker.yaml
+  s_7295de5a5caaa6::t_be70f2f1461eb7 25-29
+charts/artifact-keeper/values.yaml
+  s_7295de5a5caaa6::t_8d9721d4559c97 1297,1324,1330-1332,1337,1341-1345,1349-1351
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "63f59e7c4ddf4b2d3683fcd33696acfd3c103e5b",
+  "prompts": {},
+  "sessions": {
+    "s_7295de5a5caaa6": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "c56cd63b-ec7b-4cb0-bc81-e8eb3a40f352",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "Nicola Preda <101360330+nicola-preda@users.noreply.github.com>"
+    }
+  },
+  "token_usage": {
+    "carried": {
+      "total": {
+        "input_tokens": 18,
+        "output_tokens": 1908,
+        "cache_creation_input_tokens": 6869,
+        "cache_read_input_tokens": 1691582
+      },
+      "by_tool_model": {
+        "claude::claude-opus-5-5": {
+          "input_tokens": 18,
+          "output_tokens": 1908,
+          "cache_creation_input_tokens": 6869,
+          "cache_read_input_tokens": 1691582
+        }
+      }
+    }
+  },
+  "proton_build": "1.7.6-proton.8"
+}
