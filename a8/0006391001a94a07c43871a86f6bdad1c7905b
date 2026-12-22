@@ -1,0 +1,38 @@
+charts/artifact-keeper/tests/test_render_scan_worker.py
+  s_7295de5a5caaa6::t_3dae7fe52fd490 177
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "a80006391001a94a07c43871a86f6bdad1c7905b",
+  "prompts": {},
+  "sessions": {
+    "s_7295de5a5caaa6": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "c56cd63b-ec7b-4cb0-bc81-e8eb3a40f352",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "Nicola Preda <101360330+nicola-preda@users.noreply.github.com>"
+    }
+  },
+  "token_usage": {
+    "carried": {
+      "total": {
+        "input_tokens": 14,
+        "output_tokens": 2488,
+        "cache_creation_input_tokens": 295283,
+        "cache_read_input_tokens": 1571169
+      },
+      "by_tool_model": {
+        "claude::claude-opus-5-5": {
+          "input_tokens": 14,
+          "output_tokens": 2488,
+          "cache_creation_input_tokens": 295283,
+          "cache_read_input_tokens": 1571169
+        }
+      }
+    }
+  },
+  "proton_build": "1.7.6-proton.8"
+}
