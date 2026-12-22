@@ -1,0 +1,65 @@
+charts/artifact-keeper/tests/test_render_scan_worker.py
+  s_7295de5a5caaa6::t_2ef3fcf40fb5c3 126
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "be67155dbdc603e952204b52ac5cc8c10552e3aa",
+  "prompts": {},
+  "sessions": {
+    "s_7295de5a5caaa6": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "c56cd63b-ec7b-4cb0-bc81-e8eb3a40f352",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "Nicola Preda <101360330+nicola-preda@users.noreply.github.com>"
+    }
+  },
+  "token_usage": {
+    "attributable": {
+      "total": {
+        "input_tokens": 60,
+        "output_tokens": 8768,
+        "cache_creation_input_tokens": 107371,
+        "cache_read_input_tokens": 2603913
+      },
+      "by_tool_model": {
+        "claude::claude-opus-5-5": {
+          "input_tokens": 60,
+          "output_tokens": 8768,
+          "cache_creation_input_tokens": 107371,
+          "cache_read_input_tokens": 2603913
+        }
+      },
+      "tool_uses": {
+        "bash": 17
+      }
+    },
+    "carried": {
+      "total": {
+        "input_tokens": 160,
+        "output_tokens": 16835,
+        "cache_creation_input_tokens": 2931000,
+        "cache_read_input_tokens": 11018019
+      },
+      "by_tool_model": {
+        "claude::claude-opus-5-5": {
+          "input_tokens": 160,
+          "output_tokens": 16835,
+          "cache_creation_input_tokens": 2931000,
+          "cache_read_input_tokens": 11018019
+        }
+      }
+    },
+    "by_prompt": {
+      "s_7295de5a5caaa6": {
+        "input_tokens": 60,
+        "output_tokens": 8768,
+        "cache_creation_input_tokens": 107371,
+        "cache_read_input_tokens": 2603913
+      }
+    }
+  },
+  "proton_build": "1.7.6-proton.8"
+}
